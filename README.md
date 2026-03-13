@@ -1,16 +1,45 @@
-# portfolio
+# 🚀 Flutter Web Developer Portfolio
 
-A new Flutter project.
+This project is a personal developer portfolio built using Flutter Web.  
+It showcases my experience, projects, technical skills, and achievements as a mobile and fullstack developer.
 
-## Getting Started
+The goal of this portfolio is to demonstrate modern Flutter development practices, clean architecture, and scalable UI design.
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- Responsive design for desktop and mobile
+- Interactive UI built with Flutter Web
+- Clean and maintainable architecture
+- Modular components and reusable widgets
+- Performance optimized rendering
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🧰 Tech Stack
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- Bloc
+- Riverpod
+- REST APIs
+- Responsive UI
+- Figma-based design workflow
+
+## 📂 Sections
+
+- About Me
+- Skills & Technologies
+- Professional Experience
+- Featured Projects
+- Contact
+
+## 🎯 Purpose
+
+This portfolio serves as a showcase of my development journey, highlighting real-world projects and technical capabilities in modern mobile and web technologies.
+
+## 👨‍💻 Author
+
+Angel Minga  
+Fullstack & Mobile Developer
+
+---
+
+⭐ Feel free to explore the code and projects included in this repository.
