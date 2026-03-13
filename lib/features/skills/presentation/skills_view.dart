@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
+
 import '../../../core/theme/app_colors.dart';
-import '../../../widgets/responsive_layout.dart';
 import '../../../widgets/animated_skill_bar.dart';
+import '../../../widgets/responsive_layout.dart';
 
 class SkillsView extends StatelessWidget {
   const SkillsView({super.key});
@@ -116,7 +117,8 @@ class SkillsView extends StatelessWidget {
   List<Widget> _mobileSkills() => [
         const AnimatedSkillBar(skillName: 'Flutter', percentage: 0.95),
         const AnimatedSkillBar(skillName: 'Dart', percentage: 0.90),
-        const AnimatedSkillBar(skillName: 'Android (Kotlin/Java)', percentage: 0.75),
+    const AnimatedSkillBar(
+        skillName: 'Android (Kotlin/Java)', percentage: 0.40),
       ];
 
   List<Widget> _archSkills() => [
@@ -126,9 +128,9 @@ class SkillsView extends StatelessWidget {
       ];
 
   List<Widget> _stateSkills() => [
-        const AnimatedSkillBar(skillName: 'BLoC', percentage: 0.90),
-        const AnimatedSkillBar(skillName: 'Riverpod', percentage: 0.85),
-        const AnimatedSkillBar(skillName: 'Provider', percentage: 0.95),
+    const AnimatedSkillBar(skillName: 'Provider', percentage: 0.95),
+    const AnimatedSkillBar(skillName: 'Riverpod', percentage: 0.75),
+    const AnimatedSkillBar(skillName: 'BLoC', percentage: 0.60),
       ];
 
   List<Widget> _toolsSkills() => [
